@@ -1,0 +1,91 @@
+date,folder,growth_mb,path
+2026-01-01,Users,931.84,C:\Users\visha
+2026-01-01,Temp,829.44,C:\Users\visha\AppData\Local\Temp
+2026-01-01,Users_AppData_Local,942.08,C:\Users\visha\AppData\Local
+2026-01-05,Users,952.32,C:\Users\visha
+2026-01-05,Temp,829.44,C:\Users\visha\AppData\Local\Temp
+2026-01-05,Users_AppData_Local,911.36,C:\Users\visha\AppData\Local
+2026-01-07,Users,512.0,C:\Users\visha
+2026-01-07,Windows,3031.04,C:\Windows
+2026-01-07,Users_AppData_Local,563.2,C:\Users\visha\AppData\Local
+2026-01-08,Users,1525.76,C:\Users\visha
+2026-01-11,Users,450.56,C:\Users\visha
+2026-01-11,ProgramFiles_x86,1873.92,C:\Program Files (x86)
+2026-01-11,Temp,1290.24,C:\Users\visha\AppData\Local\Temp
+2026-01-11,Users_AppData_Local,1873.92,C:\Users\visha\AppData\Local
+2026-01-14,Users,4444.16,C:\Users\visha
+2026-01-14,Users_AppData_Local,1546.24,C:\Users\visha\AppData\Local
+2026-01-14,Users_AppData_Roaming,194.56,C:\Users\visha\AppData\Roaming
+2026-01-15,Temp,163.84,C:\Users\visha\AppData\Local\Temp
+2026-01-19,Users,901.12,C:\Users\visha
+2026-01-19,ProgramFiles,22333.44,C:\Program Files
+2026-01-19,ProgramFiles_x86,2058.24,C:\Program Files (x86)
+2026-01-19,Temp,256.0,C:\Users\visha\AppData\Local\Temp
+2026-01-19,Users_AppData_Local,696.32,C:\Users\visha\AppData\Local
+2026-01-21,Users,5509.12,C:\Users\visha
+2026-01-21,Temp,174.08,C:\Users\visha\AppData\Local\Temp
+2026-01-21,Users_AppData_Local,5488.64,C:\Users\visha\AppData\Local
+2026-01-22,Users,102.4,C:\Users\visha
+2026-01-22,Windows,378.88,C:\Windows
+2026-01-22,Users_AppData_Local,102.4,C:\Users\visha\AppData\Local
+2026-01-24,Users,1075.2,C:\Users\visha
+2026-01-24,Temp,348.16,C:\Users\visha\AppData\Local\Temp
+2026-01-24,Users_AppData_Local,768.0,C:\Users\visha\AppData\Local
+2026-01-24,Users_AppData_Roaming,266.24,C:\Users\visha\AppData\Roaming
+2026-01-26,Users,921.6,C:\Users\visha
+2026-01-26,Users_AppData_Local,983.04,C:\Users\visha\AppData\Local
+2026-01-27,Users,460.8,C:\Users\visha
+2026-01-27,ProgramFiles_x86,2754.56,C:\Program Files (x86)
+2026-01-27,Users_AppData_Local,245.76,C:\Users\visha\AppData\Local
+2026-01-28,Users_AppData_Roaming,174.08,C:\Users\visha\AppData\Roaming
+2026-01-29,Users,1474.56,C:\Users\visha
+2026-01-29,Windows,348.16,C:\Windows
+2026-01-29,Windows_Defender,204.8,C:\ProgramData\Microsoft\Windows Defender
+2026-01-31,Users_AppData_Local,225.28,C:\Users\visha\AppData\Local
+2026-02-01,Users,378.88,C:\Users\visha
+2026-02-01,ProgramFiles,1013.76,C:\Program Files
+2026-02-01,Windows,686.08,C:\Windows
+2026-02-01,Users_AppData_Local,153.6,C:\Users\visha\AppData\Local
+2026-02-03,Users,286.72,C:\Users\visha
+2026-02-03,Windows,143.36,C:\Windows
+2026-02-03,Users_AppData_Roaming,358.4,C:\Users\visha\AppData\Roaming
+2026-02-04,Users,184.32,C:\Users\visha
+2026-02-04,Users_AppData_Local,348.16,C:\Users\visha\AppData\Local
+2026-02-05,Users_AppData_Roaming,112.64,C:\Users\visha\AppData\Roaming
+2026-02-06,ProgramFiles_x86,788.48,C:\Program Files (x86)
+2026-02-06,Windows,112.64,C:\Windows
+2026-02-06,Temp,256.0,C:\Users\visha\AppData\Local\Temp
+2026-02-06,Users_AppData_Local,215.04,C:\Users\visha\AppData\Local
+2026-02-07,Users,798.72,C:\Users\visha
+2026-02-07,ProgramFiles,133.12,C:\Program Files
+2026-02-07,Windows,368.64,C:\Windows
+2026-02-07,Users_AppData_Local,860.16,C:\Users\visha\AppData\Local
+2026-02-08,Users,1157.12,C:\Users\visha
+2026-02-08,ProgramFiles_x86,1392.64,C:\Program Files (x86)
+2026-02-08,Users_AppData_Roaming,1116.16,C:\Users\visha\AppData\Roaming
+2026-02-09,Windows,204.8,C:\Windows
+2026-02-11,Users,358.4,C:\Users\visha
+2026-02-11,ProgramFiles,204.8,C:\Program Files
+2026-02-11,Windows,204.8,C:\Windows
+2026-02-11,Users_AppData_Roaming,102.4,C:\Users\visha\AppData\Roaming
+2026-02-12,Users,2160.64,C:\Users\visha
+2026-02-12,Temp,430.08,C:\Users\visha\AppData\Local\Temp
+2026-02-12,Users_AppData_Local,2508.8,C:\Users\visha\AppData\Local
+2026-02-14,Users,1587.2,C:\Users\visha
+2026-02-14,Users_AppData_Local,727.04,C:\Users\visha\AppData\Local
+2026-02-15,Users,7475.2,C:\Users\visha
+2026-02-17,Users,860.16,C:\Users\visha
+2026-02-17,ProgramFiles,102.4,C:\Program Files
+2026-02-17,ProgramFiles_x86,686.08,C:\Program Files (x86)
+2026-02-19,Users,3174.4,C:\Users\visha
+2026-02-20,Users,1095.68,C:\Users\visha
+2026-02-20,Windows,235.52,C:\Windows
+2026-02-23,Users,1812.48,C:\Users\visha
+2026-02-23,ProgramFiles_x86,102.4,C:\Program Files (x86)
+2026-02-25,Windows,337.92,C:\Windows
+2026-02-25,Temp,194.56,C:\Users\visha\AppData\Local\Temp
+2026-02-25,Users_AppData_Roaming,122.88,C:\Users\visha\AppData\Roaming
+2026-03-05,ProgramFiles,430.08,C:\Program Files
+2026-03-05,ProgramFiles_x86,665.6,C:\Program Files (x86)
+2026-03-05,Users_AppData_Local,7280.64,C:\Users\visha\AppData\Local
+2026-03-05,Users_AppData_Roaming,102.4,C:\Users\visha\AppData\Roaming
